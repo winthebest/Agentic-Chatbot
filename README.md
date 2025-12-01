@@ -266,3 +266,9 @@ MIT License - see LICENSE file for details
 - [ChromaDB](https://www.trychroma.com/) for vector storage
 - [Ollama](https://ollama.com/) for local LLM runtime
 - [React](https://reactjs.org/) for the frontend framework
+
+## Contact
+
+If you have any questions or concerns, please contact me via:
+- Email: p.votrongtien@gmail.com
+- Facebook: https://www.facebook.com/neitrong.20/
